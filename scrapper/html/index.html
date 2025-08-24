@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrapper - Инструкция по использованию</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: #4b6cb7;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .description {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .instructions {
+            padding: 30px;
+        }
+        
+        .step {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-left: 4px solid #4b6cb7;
+            background: #f9f9f9;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .step-title {
+            font-weight: 600;
+            color: #4b6cb7;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        code {
+            display: block;
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 10px 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            white-space: nowrap;
+        }
+        
+        .note {
+            background: #fff9e6;
+            border-left: 4px solid #ffcc00;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f1f1f1;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                border-radius: 8px;
+            }
+            
+            header, .instructions {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Scrapper</h1>
+            <p class="description">Инструмент для скачивания веб-сайтов</p>
+        </header>
+        
+        <div class="instructions">
+            <div class="step">
+                <div class="step-title">Инструкция по использованию:</div>
+                <p>Для того, чтобы скачать сайт, выполните в терминале следующие команды:</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-title">Шаг 1: Подключение к контейнеру</div>
+                <code>docker exec -it &lt;container_id&gt; sh</code>
+                <p>Замените <strong>&lt;container_id&gt;</strong> на идентификатор вашего контейнера.</p>
+            </div>
+            
+            <div class="step">
+                <div class="step-title">Шаг 2: Переход в директорию скрипта</div>
+                <code>cd /scrapper</code>
+            </div>
+            
+            <div class="step">
+                <div class="step-title">Шаг 3: Запуск скрипта</div>
+                <code>./scraper --url https://example.com --keyword</code>
+                <p>Замените <strong>https://example.com</strong> на URL целевого сайта и укажите нужное ключевое слово.</p>
+            </div>
+            
+            <div class="note">
+                <strong>Примечание:</strong> Убедитесь, что Docker запущен и контейнер работает перед выполнением команд.
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Scrapper | Инструмент для веб-скрапинга</p>
+        </footer>
+    </div>
+</body>
+</html>
